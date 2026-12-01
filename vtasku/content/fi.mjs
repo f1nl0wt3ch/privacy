@@ -9,7 +9,7 @@ export default {
 <p>vTaskua ylläpitää {{operator}}, {{country}}. Yhteystiedot tietosuojakysymyksiin: <a href="mailto:{{email}}">{{email}}</a>.</p>
 
 <h2>2. Mikä pysyy laitteellasi</h2>
-<p>Kaikki menot, luokat, muistiinpanot, kuittikuvat, budjetit, toistuvat menot, haut ja asetukset tallennetaan vain laitteellesi. vTasku ei yhdisty pankkiisi tai lompakkoosi. Apple Pay -tallennus saa vain summan ja kauppiaan nimen, jotka <em>itse</em> määrität Apple-oikotiessä, ja säilyttää ne laitteellasi.</p>
+<p>Kaikki menot, luokat, muistiinpanot, kuittikuvat, budjetit, toistuvat menot, haut, suosikkipaikat ja asetukset tallennetaan vain laitteellesi. vTasku ei yhdisty pankkiisi tai lompakkoosi. Apple Pay -tallennus saa vain summan ja kauppiaan nimen, jotka <em>itse</em> määrität Apple-oikotiessä, ja säilyttää ne laitteellasi.</p>
 
 <h2>3. Mikä poistuu laitteeltasi</h2>
 <table>
@@ -17,7 +17,8 @@ export default {
 <tr><td>Mainokset (Free-paketti)</td><td>Laitetunnisteet, IP-osoite (likimääräinen sijainti), mainosten käyttö, diagnostiikka</td><td>Google AdMob</td></tr>
 <tr><td>Plus-osto</td><td>Anonyymi käyttäjätunnus ja ostohistoriasi</td><td>RevenueCat sekä Apple App Store / Google Play</td></tr>
 <tr><td>Kutsukoodit (kun saatavilla)</td><td>Laitteellasi luotu satunnainen tunnus, kutsukoodisi, antamasi koodi ja Apple App Attest -avain (ks. kohta 7)</td><td>Palvelimemme</td></tr>
-<tr><td>iCloud-varmuuskopio (Plus, valinnainen)</td><td>Kopio menoistasi, budjeteistasi, nimikkeistäsi ja toistuvista menoistasi</td><td>Oma iCloud-tilisi, Applen säilyttämä</td></tr>
+<tr><td>iCloud-varmuuskopio (Plus, valinnainen)</td><td>Kopio menoistasi, budjeteistasi, nimikkeistäsi, toistuvista menoistasi ja tallennetuista paikoistasi</td><td>Oma iCloud-tilisi, Applen säilyttämä</td></tr>
+<tr><td>Paikkahaku (Plus)</td><td>Teksti, jonka kirjoitat löytääksesi paikan</td><td>Apple Maps (Apple)</td></tr>
 </table>
 <p>iCloud-varmuuskopio on pois päältä, kunnes otat sen käyttöön Asetuksissa. Apple säilyttää kopion iCloud-tililläsi, ja vain vTasku laitteillasi voi lukea sen; meillä ei ole pääsyä siihen. Poista kaikki tiedot poistaa myös iCloud-kopion.</p>
 <p>Mikään muu ei poistu laitteeltasi. Emme käytä tietojasi analytiikka- tai tekoälypalveluissa. Emme käytä sovelluksen tietoja seuraamaan sinua muissa sovelluksissa ja verkkosivustoilla.</p>

@@ -9,7 +9,7 @@ export default {
 <p>vTasku is operated by {{operator}}, {{country}}. Contact for privacy questions: <a href="mailto:{{email}}">{{email}}</a>.</p>
 
 <h2>2. What stays on your device</h2>
-<p>All expenses, categories, notes, receipt photos, budgets, recurring expenses, searches and settings are stored only on your device. vTasku does not connect to your bank or wallet. The Apple Pay capture feature only receives the amount and merchant name that <em>you</em> set up in an Apple Shortcut, and keeps them on your device.</p>
+<p>All expenses, categories, notes, receipt photos, budgets, recurring expenses, searches, settings and favourite places are stored only on your device. vTasku does not connect to your bank or wallet. The Apple Pay capture feature only receives the amount and merchant name that <em>you</em> set up in an Apple Shortcut, and keeps them on your device.</p>
 
 <h2>3. What leaves your device</h2>
 <table>
@@ -17,7 +17,8 @@ export default {
 <tr><td>Ads (Free plan)</td><td>Device identifiers, IP address (approximate location), ad interactions, diagnostics</td><td>Google AdMob</td></tr>
 <tr><td>Plus purchase</td><td>An anonymous user ID and your purchase history</td><td>RevenueCat, with Apple App Store / Google Play</td></tr>
 <tr><td>Invite codes (when available)</td><td>A random ID made on your device, your invite code, a code you enter, and an Apple App Attest key (see section 7)</td><td>Our server</td></tr>
-<tr><td>iCloud backup (Plus, optional)</td><td>A copy of your expenses, budgets, labels and recurring items</td><td>Your own iCloud account, stored by Apple</td></tr>
+<tr><td>iCloud backup (Plus, optional)</td><td>A copy of your expenses, budgets, labels, recurring items and saved places</td><td>Your own iCloud account, stored by Apple</td></tr>
+<tr><td>Place search (Plus)</td><td>The text you type to find a place</td><td>Apple Maps (Apple)</td></tr>
 </table>
 <p>The iCloud backup is off until you turn it on in Settings. Apple stores the copy in your iCloud account and only vTasku on your devices can read it; we have no access. Delete all data also removes the iCloud copy.</p>
 <p>Nothing else leaves your device. We do not use analytics or AI services on your data. We do not use the data of the app to track you across other apps and websites.</p>
