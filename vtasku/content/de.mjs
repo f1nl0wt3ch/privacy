@@ -9,7 +9,7 @@ export default {
 <p>vTasku wird betrieben von {{operator}}, {{country}}. Kontakt bei Datenschutzfragen: <a href="mailto:{{email}}">{{email}}</a>.</p>
 
 <h2>2. Was auf deinem Gerät bleibt</h2>
-<p>Alle Ausgaben, Kategorien, Notizen, Belegfotos, Budgets, wiederkehrenden Ausgaben, Suchen und Einstellungen werden nur auf deinem Gerät gespeichert. vTasku verbindet sich nicht mit deiner Bank oder deinem Wallet. Die Apple-Pay-Erfassung erhält nur den Betrag und den Händlernamen, die <em>du</em> in einem Apple-Kurzbefehl festlegst, und speichert sie auf deinem Gerät.</p>
+<p>Alle Ausgaben, Kategorien, Notizen, Belegfotos, Budgets, wiederkehrenden Ausgaben, Suchen, Lieblingsorte und Einstellungen werden nur auf deinem Gerät gespeichert. vTasku verbindet sich nicht mit deiner Bank oder deinem Wallet. Die Apple-Pay-Erfassung erhält nur den Betrag und den Händlernamen, die <em>du</em> in einem Apple-Kurzbefehl festlegst, und speichert sie auf deinem Gerät.</p>
 
 <h2>3. Was dein Gerät verlässt</h2>
 <table>
@@ -17,7 +17,8 @@ export default {
 <tr><td>Werbung (Free-Tarif)</td><td>Gerätekennungen, IP-Adresse (ungefährer Standort), Interaktionen mit Anzeigen, Diagnosedaten</td><td>Google AdMob</td></tr>
 <tr><td>Plus-Kauf</td><td>Eine anonyme Nutzer-ID und dein Kaufverlauf</td><td>RevenueCat, mit Apple App Store / Google Play</td></tr>
 <tr><td>Einladungscodes (sofern verfügbar)</td><td>Eine zufällige, auf deinem Gerät erzeugte ID, dein Einladungscode, ein von dir eingegebener Code und ein Apple-App-Attest-Schlüssel (siehe Abschnitt 7)</td><td>Unser Server</td></tr>
-<tr><td>iCloud-Backup (Plus, optional)</td><td>Eine Kopie deiner Ausgaben, Budgets, Labels und wiederkehrenden Ausgaben</td><td>Dein eigenes iCloud-Konto, gespeichert von Apple</td></tr>
+<tr><td>iCloud-Backup (Plus, optional)</td><td>Eine Kopie deiner Ausgaben, Budgets, Labels, wiederkehrenden Ausgaben und gespeicherten Orte</td><td>Dein eigenes iCloud-Konto, gespeichert von Apple</td></tr>
+<tr><td>Ortsuche (Plus)</td><td>Der Text, den du eingibst, um einen Ort zu finden</td><td>Apple Maps (Apple)</td></tr>
 </table>
 <p>Das iCloud-Backup ist aus, bis du es in den Einstellungen einschaltest. Die Kopie liegt bei Apple in deinem iCloud-Konto und kann nur von vTasku auf deinen Geräten gelesen werden; wir haben keinen Zugriff. „Alle Daten löschen“ entfernt auch die iCloud-Kopie.</p>
 <p>Sonst verlässt nichts dein Gerät. Wir nutzen keine Analyse- oder KI-Dienste für deine Daten. Wir verwenden die Daten der App nicht, um dich über andere Apps und Websites hinweg zu verfolgen.</p>

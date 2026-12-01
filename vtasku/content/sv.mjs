@@ -9,7 +9,7 @@ export default {
 <p>vTasku drivs av {{operator}}, {{country}}. Kontakt för integritetsfrågor: <a href="mailto:{{email}}">{{email}}</a>.</p>
 
 <h2>2. Vad som stannar på din enhet</h2>
-<p>Alla utgifter, kategorier, anteckningar, kvittofoton, budgetar, återkommande utgifter, sökningar och inställningar lagras bara på din enhet. vTasku ansluter inte till din bank eller plånbok. Apple Pay-funktionen får bara det belopp och det butiksnamn som <em>du</em> ställer in i en Apple-genväg och sparar dem på din enhet.</p>
+<p>Alla utgifter, kategorier, anteckningar, kvittofoton, budgetar, återkommande utgifter, sökningar, favoriter och sparade platser samt inställningar lagras bara på din enhet. vTasku ansluter inte till din bank eller plånbok. Apple Pay-funktionen får bara det belopp och det butiksnamn som <em>du</em> ställer in i en Apple-genväg och sparar dem på din enhet.</p>
 
 <h2>3. Vad som lämnar din enhet</h2>
 <table>
@@ -17,7 +17,8 @@ export default {
 <tr><td>Annonser (Free-planen)</td><td>Enhetsidentifierare, IP-adress (ungefärlig plats), interaktion med annonser, diagnostik</td><td>Google AdMob</td></tr>
 <tr><td>Plus-köp</td><td>Ett anonymt användar-ID och din köphistorik</td><td>RevenueCat, tillsammans med Apple App Store / Google Play</td></tr>
 <tr><td>Inbjudningskoder (när de finns)</td><td>Ett slumpmässigt ID skapat på din enhet, din inbjudningskod, en kod du anger och en Apple App Attest-nyckel (se avsnitt 7)</td><td>Vår server</td></tr>
-<tr><td>iCloud-säkerhetskopia (Plus, valfri)</td><td>En kopia av dina utgifter, budgetar, etiketter och återkommande utgifter</td><td>Ditt eget iCloud-konto, lagrat av Apple</td></tr>
+<tr><td>iCloud-säkerhetskopia (Plus, valfri)</td><td>En kopia av dina utgifter, budgetar, etiketter, återkommande utgifter och sparade platser</td><td>Ditt eget iCloud-konto, lagrat av Apple</td></tr>
+<tr><td>Platsökning (Plus)</td><td>Texten du skriver för att hitta en plats</td><td>Apple Maps (Apple)</td></tr>
 </table>
 <p>iCloud-säkerhetskopian är avstängd tills du slår på den i Inställningar. Apple lagrar kopian i ditt iCloud-konto och den kan bara läsas av vTasku på dina enheter; vi har ingen åtkomst. Radera alla data tar också bort iCloud-kopian.</p>
 <p>Inget annat lämnar din enhet. Vi använder inga analys- eller AI-tjänster på dina data. Vi använder inte appens data för att spåra dig över andra appar och webbplatser.</p>

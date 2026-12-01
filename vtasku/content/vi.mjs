@@ -9,7 +9,7 @@ export default {
 <p>vTasku do {{operator}}, {{country}} vận hành. Liên hệ về quyền riêng tư: <a href="mailto:{{email}}">{{email}}</a>.</p>
 
 <h2>2. Dữ liệu ở lại trên thiết bị</h2>
-<p>Mọi khoản chi, danh mục, ghi chú, ảnh hóa đơn, ngân sách, khoản chi định kỳ, tìm kiếm và cài đặt chỉ được lưu trên thiết bị. vTasku không kết nối với ngân hàng hay ví của bạn. Tính năng ghi Apple Pay chỉ nhận số tiền và tên nơi chi mà <em>chính bạn</em> thiết lập trong Phím tắt của Apple và giữ chúng trên thiết bị.</p>
+<p>Mọi khoản chi, danh mục, ghi chú, ảnh hóa đơn, ngân sách, khoản chi định kỳ, tìm kiếm, vị trí yêu thích và cài đặt chỉ được lưu trên thiết bị. vTasku không kết nối với ngân hàng hay ví của bạn. Tính năng ghi Apple Pay chỉ nhận số tiền và tên nơi chi mà <em>chính bạn</em> thiết lập trong Phím tắt của Apple và giữ chúng trên thiết bị.</p>
 
 <h2>3. Dữ liệu rời khỏi thiết bị</h2>
 <table>
@@ -17,7 +17,8 @@ export default {
 <tr><td>Quảng cáo (gói Miễn phí)</td><td>Mã thiết bị, địa chỉ IP (vị trí gần đúng), tương tác quảng cáo, dữ liệu chẩn đoán</td><td>Google AdMob</td></tr>
 <tr><td>Mua gói Plus</td><td>Mã người dùng ẩn danh và lịch sử mua</td><td>RevenueCat, cùng Apple App Store / Google Play</td></tr>
 <tr><td>Mã mời (khi có)</td><td>Một mã ngẫu nhiên tạo trên máy, mã mời của bạn, mã bạn nhập và khóa Apple App Attest (xem mục 7)</td><td>Máy chủ của chúng tôi</td></tr>
-<tr><td>Sao lưu iCloud (Plus, tùy chọn)</td><td>Bản sao chi tiêu, ngân sách, nhãn và khoản chi định kỳ</td><td>Tài khoản iCloud của chính bạn, do Apple lưu trữ</td></tr>
+<tr><td>Sao lưu iCloud (Plus, tùy chọn)</td><td>Bản sao chi tiêu, ngân sách, nhãn, khoản chi định kỳ và vị trí đã lưu</td><td>Tài khoản iCloud của chính bạn, do Apple lưu trữ</td></tr>
+<tr><td>Tìm kiếm vị trí (Plus)</td><td>Văn bản bạn nhập để tìm vị trí</td><td>Apple Maps (Apple)</td></tr>
 </table>
 <p>Sao lưu iCloud tắt cho đến khi bạn bật trong Cài đặt. Bản sao do Apple lưu trong tài khoản iCloud của bạn và chỉ vTasku trên các thiết bị của bạn đọc được; chúng tôi không có quyền truy cập. Xóa tất cả dữ liệu cũng xóa bản sao trên iCloud.</p>
 <p>Không có dữ liệu nào khác rời khỏi thiết bị. Chúng tôi không dùng công cụ phân tích hay dịch vụ AI trên dữ liệu của bạn, và không dùng dữ liệu của ứng dụng để theo dõi bạn qua các ứng dụng và trang web khác.</p>
