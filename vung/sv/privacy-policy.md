@@ -64,7 +64,7 @@ Vår server lagrar sedan: båda support-ID:na, inbjudningskoden, vilket ID som b
 
 **Serverloggar.** Precis som alla internettjänster ser vår server och dess värdleverantör din IP-adress och tidpunkten för varje förfrågan. Vi använder detta endast för säkerhet och för att förhindra missbruk, och sparar det i upp till 30 dagar.
 
-**Drift.** Servern och dess databas körs hos Heroku (Salesforce, Inc.) i dess EU-region (Amazon Web Services datacenter på Irland). Leverantören är vårt personuppgiftsbiträde.
+**Drift.** Servern och dess databas körs på Amazon Lightsail, en tjänst från Amazon Web Services (Amazon Web Services EMEA SARL), i AWS-regionen Europa (Stockholm) i Sverige. Leverantören är vårt personuppgiftsbiträde.
 
 ### 4.3 Ränteuppgifter
 Om du följer ett bolån kopplat till Euribor kan Appen hämta den senaste referensräntan från en offentlig datatjänst (Europeiska centralbankens dataportal). Precis som vid alla internetförfrågningar röjer detta din IP-adress och enhetstyp för den tjänsten. Förfrågan innehåller inga av dina ekonomiska uppgifter.
@@ -110,7 +110,7 @@ Vi använder ingen egen analys- eller reklamprofileringsprogramvara, vi använde
 
 - **Apple** (och **Google** på Android) för köp och appdistribution, samt Apple för App Attest.
 - **RevenueCat, Inc.** för hantering av prenumerationer och gratis Plus-tid.
-- **Heroku (Salesforce, Inc.)** för drift av vår server och databas inom EU.
+- **Amazon Web Services** (AWS Lightsail) för drift av vår server och databas i Sverige, inom EU.
 - **Google AdMob** för annonser i gratisversionen.
 - **Europeiska centralbanken** (offentlig datatjänst) för uppslag av räntor.
 - Myndigheter, där lagen kräver det.
@@ -119,7 +119,7 @@ Vi säljer inte personuppgifter. Vi har inga andra reklam- eller datapartner.
 
 ## 7. Överföringar utanför EES
 
-Vår server och databas finns inom EU. Vissa av leverantörerna ovan (till exempel Google, Apple, RevenueCat och Salesforce, företaget bakom Heroku) är baserade i eller behandlar uppgifter i USA eller andra länder. När detta sker förlitar vi oss på de skyddsåtgärder som GDPR kräver, till exempel EU–US Data Privacy Framework (om leverantören är certifierad) eller EU:s standardavtalsklausuler.
+Vår server och databas finns inom EU. Vissa av leverantörerna ovan (till exempel Google, Apple, RevenueCat och Amazon Web Services, vars moderbolag är baserat i USA) är baserade i eller behandlar uppgifter i USA eller andra länder. När detta sker förlitar vi oss på de skyddsåtgärder som GDPR kräver, till exempel EU–US Data Privacy Framework (om leverantören är certifierad) eller EU:s standardavtalsklausuler.
 
 ## 8. Hur länge vi sparar uppgifter
 

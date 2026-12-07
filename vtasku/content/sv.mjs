@@ -36,7 +36,7 @@ export default {
 <p>Om du använder inbjudningskoder lagrar vår server: ett slumpmässigt användar-ID skapat på din enhet, din inbjudningskod, slutdatum för eventuell bonustid för Plus samt den publika nyckeln och en räknare för en Apple App Attest-nyckel. Med App Attest kontrollerar vi att förfrågningar kommer från en äkta kopia av appen, och Apple deltar i kontrollen. Vi lagrar inte ditt namn, din e-postadress, IP-adress eller dina utgifter. När du använder <em>Radera alla data</em> i appen raderas din serverpost. En inbjudningspost kan finnas kvar utan något ID så att årsgränserna fortsätter fungera.</p>
 
 <h2>8. Drift och loggar</h2>
-<p>Servern körs på Heroku i {{serverRegion}}. Herokus routningsloggar kan under en kort tid innehålla IP-adresser; våra egna loggar innehåller bara sökväg, statuskod och varaktighet. Vi använder din IP-adress endast i minnet för att begränsa missbruk.</p>
+<p>Servern körs på Amazon Web Services (AWS Lightsail) i {{serverRegion}}. Vår hostingleverantör kan under en kort tid se IP-adresser i förfrågningarna; våra egna loggar innehåller bara sökväg, statuskod och varaktighet. Vi använder din IP-adress endast i minnet för att begränsa missbruk.</p>
 
 <h2>9. Hur länge vi sparar data</h2>
 <p>Data på din enhet finns kvar tills du raderar dem eller tar bort appen. Serverposter finns kvar tills du använder Radera alla data eller ber oss radera dem. Tredje parter (Google, RevenueCat, Apple) sparar data enligt sina egna policyer.</p>

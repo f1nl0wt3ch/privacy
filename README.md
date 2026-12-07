@@ -138,7 +138,7 @@ A short summary. The pages themselves are the binding text.
 | Account or sign-in | None | None |
 | Ads | Google AdMob in the free version, non-personalised, consent form in the EEA, UK and Switzerland, none with Plus | Google AdMob on the Free plan, not personalised on iOS, consent form in the EEA, UK and Switzerland, none with Plus |
 | Purchases | Apple or Google, with RevenueCat for the Plus status | Apple or Google, with RevenueCat for the Plus status |
-| Own server | Heroku, EU region (Ireland). Stores a random support ID, invite codes and records, free Plus grants and App Attest key IDs | Heroku, EU region (Ireland). Stores a random ID, the invite code, the end date of bonus Plus time and an App Attest key |
+| Own server | AWS Lightsail, Stockholm (Sweden), EU. Stores a random support ID, invite codes and records, free Plus grants and App Attest key IDs | AWS Lightsail, Stockholm (Sweden), EU. Stores a random ID, the invite code, the end date of bonus Plus time and an App Attest key |
 | Other data flows | Euribor rate lookup at the European Central Bank's data portal | Optional iCloud backup (Plus) in the user's own iCloud. Optional on-device file with monthly totals per category that Vung can read |
 | Analytics and tracking | No own analytics, no cross-app tracking, no sale of data | No analytics or AI services on user data, no cross-app tracking |
 | Deletion | "Delete all data" in the app, server data by email | "Delete all data" in the app, which also removes the server record and the iCloud copy |

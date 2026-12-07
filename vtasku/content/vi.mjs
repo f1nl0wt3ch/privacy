@@ -36,7 +36,7 @@ export default {
 <p>Nếu bạn dùng mã mời, máy chủ của chúng tôi lưu: một mã người dùng ngẫu nhiên tạo trên máy bạn, mã mời của bạn, ngày kết thúc thời gian Plus thưởng, và khóa công khai cùng bộ đếm của một khóa Apple App Attest. App Attest giúp chúng tôi kiểm tra yêu cầu đến từ bản ứng dụng chính hãng, và Apple tham gia vào việc kiểm tra này. Chúng tôi không lưu tên, email, địa chỉ IP hay khoản chi của bạn. Khi bạn dùng <em>Xóa toàn bộ dữ liệu</em> trong ứng dụng, bản ghi của bạn trên máy chủ bị xóa. Một bản ghi giới thiệu có thể còn lại nhưng không kèm mã nhận dạng nào, để giới hạn theo năm vẫn hoạt động.</p>
 
 <h2>8. Lưu trữ và nhật ký</h2>
-<p>Máy chủ chạy trên Heroku tại {{serverRegionVi}}. Nhật ký định tuyến của Heroku có thể chứa địa chỉ IP trong thời gian ngắn; nhật ký của chúng tôi chỉ có đường dẫn yêu cầu, mã trạng thái và thời gian xử lý. Địa chỉ IP chỉ được dùng trong bộ nhớ để hạn chế lạm dụng.</p>
+<p>Máy chủ chạy trên Amazon Web Services (AWS Lightsail) tại {{serverRegionVi}}. Nhà cung cấp hosting có thể thấy địa chỉ IP của các yêu cầu trong thời gian ngắn; nhật ký của chúng tôi chỉ có đường dẫn yêu cầu, mã trạng thái và thời gian xử lý. Địa chỉ IP chỉ được dùng trong bộ nhớ để hạn chế lạm dụng.</p>
 
 <h2>9. Thời gian lưu trữ</h2>
 <p>Dữ liệu trên thiết bị tồn tại đến khi bạn xóa hoặc gỡ ứng dụng. Bản ghi trên máy chủ tồn tại đến khi bạn dùng Xóa toàn bộ dữ liệu hoặc yêu cầu chúng tôi xóa. Bên thứ ba (Google, RevenueCat, Apple) giữ dữ liệu theo chính sách của họ.</p>

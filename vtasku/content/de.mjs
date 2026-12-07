@@ -36,7 +36,7 @@ export default {
 <p>Wenn du Einladungscodes nutzt, speichert unser Server: eine zufällige, auf deinem Gerät erzeugte Nutzer-ID, deinen Einladungscode, das Enddatum einer eventuellen Plus-Bonuszeit sowie den öffentlichen Schlüssel und einen Zähler eines Apple-App-Attest-Schlüssels. Mit App Attest prüfen wir, ob Anfragen von einer echten Kopie der App stammen; Apple ist an dieser Prüfung beteiligt. Wir speichern weder deinen Namen noch deine E-Mail-Adresse, IP-Adresse oder Ausgaben. Wenn du in der App <em>Alle Daten löschen</em> verwendest, wird dein Serverdatensatz gelöscht. Ein Einladungsdatensatz kann ohne jede ID bestehen bleiben, damit die jährlichen Limits weiter funktionieren.</p>
 
 <h2>8. Hosting und Protokolle</h2>
-<p>Der Server läuft bei Heroku in {{serverRegion}}. Die Routing-Protokolle von Heroku können kurzzeitig IP-Adressen enthalten; unsere eigenen Protokolle enthalten nur Pfad, Statuscode und Dauer der Anfrage. Deine IP-Adresse verwenden wir nur im Arbeitsspeicher, um Missbrauch zu begrenzen.</p>
+<p>Der Server läuft bei Amazon Web Services (AWS Lightsail) in {{serverRegion}}. Unser Hosting-Anbieter kann IP-Adressen der Anfragen kurzzeitig sehen; unsere eigenen Protokolle enthalten nur Pfad, Statuscode und Dauer der Anfrage. Deine IP-Adresse verwenden wir nur im Arbeitsspeicher, um Missbrauch zu begrenzen.</p>
 
 <h2>9. Speicherdauer</h2>
 <p>Daten auf deinem Gerät bleiben, bis du sie löschst oder die App entfernst. Serverdatensätze bleiben, bis du „Alle Daten löschen“ verwendest oder uns um Löschung bittest. Dritte (Google, RevenueCat, Apple) speichern Daten nach ihren eigenen Richtlinien.</p>

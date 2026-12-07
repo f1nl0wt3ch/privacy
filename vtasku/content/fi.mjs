@@ -36,7 +36,7 @@ export default {
 <p>Jos käytät kutsukoodeja, palvelimemme tallentaa: laitteellasi luodun satunnaisen käyttäjätunnuksen, kutsukoodisi, mahdollisen Plus-bonusajan päättymispäivän sekä Apple App Attest -avaimen julkisen avaimen ja laskurin. App Attestilla tarkistamme, että pyynnöt tulevat aidosta sovelluksen kopiosta, ja Apple osallistuu tähän tarkistukseen. Emme tallenna nimeäsi, sähköpostiosoitettasi, IP-osoitettasi tai menojasi. Kun käytät sovelluksessa toimintoa <em>Poista kaikki tiedot</em>, palvelinrekisterisi poistetaan. Kutsutietue voi jäädä ilman mitään tunnusta, jotta vuosirajat toimivat edelleen.</p>
 
 <h2>8. Palvelinympäristö ja lokit</h2>
-<p>Palvelin toimii Herokussa alueella {{serverRegion}}. Herokun reitityslokit voivat sisältää IP-osoitteita lyhyen aikaa; omat lokimme sisältävät vain pyynnön polun, tilakoodin ja keston. Käytämme IP-osoitettasi vain muistissa väärinkäytön rajoittamiseen.</p>
+<p>Palvelin toimii Amazon Web Servicesissä (AWS Lightsail) alueella {{serverRegion}}. Palvelinhotellin tarjoaja voi nähdä pyyntöjen IP-osoitteet lyhyen aikaa; omat lokimme sisältävät vain pyynnön polun, tilakoodin ja keston. Käytämme IP-osoitettasi vain muistissa väärinkäytön rajoittamiseen.</p>
 
 <h2>9. Kuinka kauan säilytämme tietoja</h2>
 <p>Laitteellasi olevat tiedot säilyvät, kunnes poistat ne tai poistat sovelluksen. Palvelintietueet säilyvät, kunnes käytät toimintoa Poista kaikki tiedot tai pyydät meitä poistamaan ne. Kolmannet osapuolet (Google, RevenueCat, Apple) säilyttävät tietoja omien käytäntöjensä mukaan.</p>

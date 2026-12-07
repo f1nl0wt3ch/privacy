@@ -64,7 +64,7 @@ Palvelimemme tallentaa tämän jälkeen: molemmat tukitunnukset, kutsukoodin, ku
 
 **Palvelinlokit.** Kuten missä tahansa internetpalvelussa, palvelimemme ja sen hosting-palveluntarjoaja näkevät IP-osoitteesi ja kunkin pyynnön ajankohdan. Käytämme näitä tietoja vain tietoturvaan ja väärinkäytösten estämiseen ja säilytämme niitä enintään 30 päivää.
 
-**Hosting.** Palvelin ja sen tietokanta toimivat Herokussa (Salesforce, Inc.) sen EU-alueella (Amazon Web Servicesin datakeskukset Irlannissa). Palveluntarjoaja toimii henkilötietojen käsittelijänämme.
+**Hosting.** Palvelin ja sen tietokanta toimivat Amazon Lightsailissa, joka on Amazon Web Servicesin (Amazon Web Services EMEA SARL) palvelu, AWS:n Euroopan (Tukholma) alueella Ruotsissa. Palveluntarjoaja toimii henkilötietojen käsittelijänämme.
 
 ### 4.3 Korkotiedot
 Jos seuraat Euriborin mukaan sidottua asuntolainaa, Sovellus voi hakea uusimman viitekoron julkisesta tietopalvelusta (Euroopan keskuspankin tietoportaali). Kuten kaikissa internet-pyynnöissä, tämä paljastaa IP-osoitteesi ja laitetyyppisi kyseiselle palvelulle. Pyyntö ei sisällä mitään taloustietojasi.
@@ -110,7 +110,7 @@ Emme käytä omaa analytiikka- tai mainosprofilointiohjelmistoa, emme käytä so
 
 - **Apple** (ja Androidilla **Google**) ostoksia ja sovelluksen jakelua varten sekä Apple App Attestia varten.
 - **RevenueCat, Inc.** tilausten hallintaa ja ilmaista Plus-aikaa varten.
-- **Heroku (Salesforce, Inc.)** palvelimemme ja tietokantamme ylläpitoa varten EU:ssa.
+- **Amazon Web Services** (AWS Lightsail) palvelimemme ja tietokantamme ylläpitoa varten Ruotsissa, EU:ssa.
 - **Google AdMob** ilmaisversion mainoksia varten.
 - **Euroopan keskuspankki** (julkinen tietopalvelu) korkotietojen hakua varten.
 - Viranomaiset, kun laki sitä edellyttää.
@@ -119,7 +119,7 @@ Emme myy henkilötietoja. Meillä ei ole muita mainos- tai tietokumppaneita.
 
 ## 7. Siirrot EU:n/ETA:n ulkopuolelle
 
-Palvelimemme ja tietokantamme sijaitsevat EU:ssa. Jotkin edellä mainituista palveluntarjoajista (esimerkiksi Google, Apple, RevenueCat ja Herokun taustalla oleva Salesforce) toimivat Yhdysvalloissa tai muissa maissa tai käsittelevät tietoja siellä. Tällöin tukeudumme GDPR:n edellyttämiin suojatoimiin, kuten EU:n ja Yhdysvaltojen väliseen tietosuojakehykseen (Data Privacy Framework), jos palveluntarjoaja on sertifioitu, tai EU:n vakiosopimuslausekkeisiin.
+Palvelimemme ja tietokantamme sijaitsevat EU:ssa. Jotkin edellä mainituista palveluntarjoajista (esimerkiksi Google, Apple, RevenueCat ja Amazon Web Services, jonka emoyhtiö on Yhdysvalloissa) toimivat Yhdysvalloissa tai muissa maissa tai käsittelevät tietoja siellä. Tällöin tukeudumme GDPR:n edellyttämiin suojatoimiin, kuten EU:n ja Yhdysvaltojen väliseen tietosuojakehykseen (Data Privacy Framework), jos palveluntarjoaja on sertifioitu, tai EU:n vakiosopimuslausekkeisiin.
 
 ## 8. Kuinka kauan säilytämme tietoja
 

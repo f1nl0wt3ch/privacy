@@ -65,7 +65,7 @@ Máy chủ khi đó lưu: hai mã hỗ trợ, mã mời, mã nào đã mời mã
 
 **Nhật ký máy chủ.** Như mọi dịch vụ internet, máy chủ và nhà cung cấp hosting thấy địa chỉ IP và thời điểm của mỗi yêu cầu. Chúng tôi chỉ dùng để bảo mật và chống lạm dụng, và lưu tối đa 30 ngày.
 
-**Hosting.** Máy chủ và cơ sở dữ liệu chạy tại Heroku (Salesforce, Inc.), vùng EU (trung tâm dữ liệu của Amazon Web Services tại Ireland). Nhà cung cấp là bên xử lý dữ liệu thay cho chúng tôi.
+**Hosting.** Máy chủ và cơ sở dữ liệu chạy trên Amazon Lightsail, một dịch vụ của Amazon Web Services (Amazon Web Services EMEA SARL), tại vùng AWS Châu Âu (Stockholm) ở Thụy Điển. Nhà cung cấp là bên xử lý dữ liệu thay cho chúng tôi.
 
 ### 4.3 Dữ liệu lãi suất
 Nếu bạn theo dõi khoản vay nhà gắn Euribor, Ứng dụng có thể lấy lãi suất tham chiếu mới nhất từ một dịch vụ dữ liệu công khai (cổng dữ liệu của Ngân hàng Trung ương châu Âu). Như mọi yêu cầu internet, dịch vụ đó thấy địa chỉ IP và loại thiết bị của bạn. Yêu cầu không chứa dữ liệu tài chính của bạn.
@@ -111,7 +111,7 @@ Chúng tôi không dùng phần mềm phân tích hay lập hồ sơ quảng cá
 
 - **Apple** (và **Google** trên Android) cho việc mua hàng và phân phối ứng dụng, và Apple cho App Attest.
 - **RevenueCat, Inc.** cho việc quản lý đăng ký và thời gian Plus miễn phí.
-- **Heroku (Salesforce, Inc.)** để vận hành máy chủ và cơ sở dữ liệu tại EU.
+- **Amazon Web Services** (AWS Lightsail) để vận hành máy chủ và cơ sở dữ liệu tại Thụy Điển, thuộc EU.
 - **Google AdMob** cho quảng cáo ở bản miễn phí.
 - **Ngân hàng Trung ương châu Âu** (dịch vụ dữ liệu công khai) cho việc tra cứu lãi suất.
 - Cơ quan nhà nước khi pháp luật yêu cầu.
@@ -120,7 +120,7 @@ Chúng tôi không bán dữ liệu cá nhân và không có đối tác quảng
 
 ## 7. Chuyển dữ liệu ra ngoài EEA
 
-Máy chủ và cơ sở dữ liệu của chúng tôi đặt tại EU. Một số nhà cung cấp nêu trên (ví dụ Google, Apple, RevenueCat và Salesforce, công ty sở hữu Heroku) đặt tại hoặc xử lý dữ liệu ở Hoa Kỳ hay quốc gia khác. Khi đó chúng tôi dựa vào các biện pháp bảo vệ mà GDPR yêu cầu, như Khung bảo mật dữ liệu EU–Hoa Kỳ (nếu nhà cung cấp được chứng nhận) hoặc Điều khoản hợp đồng tiêu chuẩn của EU.
+Máy chủ và cơ sở dữ liệu của chúng tôi đặt tại EU. Một số nhà cung cấp nêu trên (ví dụ Google, Apple, RevenueCat và Amazon Web Services, công ty mẹ đặt tại Hoa Kỳ) đặt tại hoặc xử lý dữ liệu ở Hoa Kỳ hay quốc gia khác. Khi đó chúng tôi dựa vào các biện pháp bảo vệ mà GDPR yêu cầu, như Khung bảo mật dữ liệu EU–Hoa Kỳ (nếu nhà cung cấp được chứng nhận) hoặc Điều khoản hợp đồng tiêu chuẩn của EU.
 
 ## 8. Thời gian lưu giữ
 
