@@ -128,3 +128,4 @@ tags
 # End of https://www.gitignore.io/api/macos,vim,intellij,scala,sbt,git
 # Only local files
 only-local/
+*.patch

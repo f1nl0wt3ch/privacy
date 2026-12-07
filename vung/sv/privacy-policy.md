@@ -6,7 +6,7 @@ lang: sv
 
 # Integritetspolicy
 
-**App:** Vung ("Appen") · **Senast uppdaterad:** 12 november 2026 · **Gäller från:** 15 november 2026
+**App:** Vung ("Appen") · **Senast uppdaterad:** 7 december 2026 · **Gäller från:** 7 december 2026
 
 [English](../../privacy/) (den engelska texten är originalet; om översättningen avviker gäller den engelska texten, om inte lagen i ditt land ger dig starkare rättigheter) · [Suomi](../../fi/privacy/) · [Deutsch](../../de/privacy/) · [Tiếng Việt](../../vi/privacy/)
 
@@ -16,7 +16,7 @@ lang: sv
 - **Inget konto.** Du behöver inte registrera dig eller logga in. Vi frågar inte efter ditt namn, din e-postadress eller ditt telefonnummer.
 - **En liten server för inbjudningar och gratis Plus, inget annat.** Om du använder **Bjud in vänner**, eller om vår support ger dig gratis Plus, lagrar vår server ett slumpmässigt ID för Appen, din inbjudningskod och belöningarna. Den tar aldrig emot dina ekonomiska uppgifter (se avsnitt 4.2).
 - **Gratisversionen visar annonser. Plus har inga.** Annonserna levereras av Google AdMob, och då lämnar vissa uppgifter din enhet (se avsnitt 4.4). Vi ger aldrig annonsörer uppgifter om dina skulder, din inkomst, dina tillgångar eller din poäng.
-- **Vi säljer aldrig dina personuppgifter**, och vi spårar dig inte i andra företags appar och webbplatser.
+- **Vi säljer aldrig dina personuppgifter**, och i gratisversionen kan Googles annonser innebära "spårning" enligt Apples definition (se avsnitt 4.4). Vi frågar om ditt tillstånd först, och du kan säga nej.
 - **Du kan radera allt** när som helst, i Appen och genom att mejla oss (se avsnitt 9).
 
 ## 2. Vem som ansvarar
@@ -75,7 +75,8 @@ Gratisversionen visar annonser märkta "Sponsrat", som levereras av **Google AdM
 Det här gör vi för att begränsa detta:
 - Vi begär **endast icke-personanpassade annonser**. Annonser väljs utifrån allmänt sammanhang (ditt land, ditt språk och vilken skärm du är på), inte utifrån en profil av dig.
 - Vi lämnar **aldrig** dina skulder, din inkomst, dina tillgångar, din poäng eller andra uppgifter du angett till Google eller annonsörer.
-- Vi ber inte om tillstånd att spåra dig i andra företags appar och webbplatser, eftersom vi inte gör det.
+- På iPhone frågar Appen om ditt tillstånd med Apples **App Tracking Transparency**-ruta innan någon annons begärs. Uppgifter som Google behandlar i gratisversionen för reklam, till exempel en enhetsidentifierare, kan användas för reklam och mätning, vilket Apple räknar som spårning. Om du väljer **Be appen att inte spåra** fungerar Appen likadant och visar fortfarande icke-personanpassade annonser. Du kan ändra detta när som helst i iOS **Inställningar → Integritet och säkerhet → Spårning**. Annonsprogramvaran kan dessutom samla in kraschloggar och prestandadata (t.ex. starttid).
+- **Frivilliga belöningsannonser (gratisversionen):** På ett låst diagram kan du välja att titta på en annons. Annonsen startar bara när du trycker på knappen. Efteråt öppnas just det diagrammet i cirka 10 sekunder och låses sedan igen. Inget krävs av dig, och samma uppgifter och val som beskrivs i det här avsnittet gäller.
 - Vi visar inga annonser under konfigurationen, i formulär, på poängskärmen eller på köpskärmen, och högst en annons per skärm.
 - Inom Europeiska ekonomiska samarbetsområdet, i Storbritannien, i Schweiz och i andra regioner där lagen kräver det visar Appen **Googles samtyckesmeddelande** innan annonser begärs, och Googles mätning börjar först därefter. Annonser visas endast enligt ditt val; om du tackar nej kan du se färre annonser eller inga alls. Du kan öppna valen igen när som helst under **Profil → Integritet och annonser**.
 - **Vung Plus stänger av all reklam**, och inga annonsförfrågningar görs så länge Plus är aktivt.
@@ -142,7 +143,7 @@ Vår server och databas finns inom EU. Vissa av leverantörerna ovan (till exemp
 
 **Radera eller se dina uppgifter på vår server:** mejla oss ditt support-ID (helst innan du använder "Radera alla data") och berätta vad du vill. Vi raderar eller skickar de inbjudningsuppgifter, koder och tilldelningar som är kopplade till det inom en månad. En tilldelning av gratis Plus upphör när vi raderar den.
 
-**På din telefon:** ta bort Appen; återställ enhetens annonsidentifierare eller begränsa annonsspårning i iOS-inställningarna; hantera eller avsluta din prenumeration under Inställningar → ditt namn → Prenumerationer.
+**På din telefon:** ta bort Appen; återställ enhetens annonsidentifierare eller ändra ditt spårningsval i iOS Inställningar → Integritet och säkerhet → Spårning; hantera eller avsluta din prenumeration under Inställningar → ditt namn → Prenumerationer.
 
 **Lagstadgade rättigheter.** Om GDPR gäller för dig har du rätt att få tillgång till, rätta, radera eller begränsa behandlingen av, eller invända mot behandlingen av, personuppgifter vi har om dig, rätt till dataportabilitet och rätt att när som helst återkalla ditt samtycke (återkallelsen påverkar inte tidigare behandling). Vår server känner dig bara genom ditt slumpmässiga support-ID, så vi behöver det ID:t för att hitta dina uppgifter. För att utöva rättigheter som rör uppgifter som behandlas av Google, Apple eller RevenueCat kan du också kontakta dem direkt.
 

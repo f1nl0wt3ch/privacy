@@ -6,7 +6,7 @@ lang: de
 
 # Datenschutzerklärung
 
-**App:** Vung („die App“) · **Zuletzt aktualisiert:** 12. November 2026 · **Gültig ab:** 15. November 2026
+**App:** Vung („die App“) · **Zuletzt aktualisiert:** 7. Dezember 2026 · **Gültig ab:** 7. Dezember 2026
 
 [English](../../privacy/) (der englische Text ist das Original; weicht die Übersetzung ab, gilt der englische Text, es sei denn, das Recht Ihres Landes gewährt Ihnen stärkere Rechte) · [Suomi](../../fi/privacy/) · [Svenska](../../sv/privacy/) · [Tiếng Việt](../../vi/privacy/)
 
@@ -16,7 +16,7 @@ lang: de
 - **Kein Konto.** Sie müssen sich weder registrieren noch anmelden. Wir fragen nicht nach Ihrem Namen, Ihrer E-Mail-Adresse oder Telefonnummer.
 - **Ein kleiner Server für Einladungen und kostenloses Plus, sonst nichts.** Wenn Sie **Freunde einladen** nutzen oder unser Support Ihnen kostenloses Plus gewährt, speichert unser Server eine zufällige ID der App, Ihren Einladungscode und die Prämien. Ihre Finanzdaten erhält er nie (siehe Abschnitt 4.2).
 - **Die kostenlose Version zeigt Werbung. Plus nicht.** Die Anzeigen werden von Google AdMob bereitgestellt, wobei Daten Ihr Gerät verlassen (siehe Abschnitt 4.4). Wir geben Werbetreibenden niemals Ihre Schulden, Ihr Einkommen, Ihr Vermögen oder Ihre Punktzahl weiter.
-- **Wir verkaufen Ihre personenbezogenen Daten nie**, und wir verfolgen Sie nicht über Apps und Websites anderer Unternehmen hinweg.
+- **Wir verkaufen Ihre personenbezogenen Daten nie**, und in der kostenlosen Version kann die Werbung von Google nach Apples Definition „Tracking“ umfassen (siehe Abschnitt 4.4). Wir fragen vorher um Ihre Erlaubnis, und Sie können ablehnen.
 - **Sie können jederzeit alles löschen**, in der App und per E-Mail an uns (siehe Abschnitt 9).
 
 ## 2. Verantwortlicher
@@ -75,7 +75,8 @@ Die kostenlose Version zeigt als „Gesponsert“ gekennzeichnete Anzeigen, die 
 Das tun wir, um dies zu begrenzen:
 - Wir fordern **ausschließlich nicht personalisierte Anzeigen** an. Anzeigen werden anhand des allgemeinen Kontexts ausgewählt (Ihr Land, Ihre Sprache und der aktuelle Bildschirm), nicht anhand eines Profils von Ihnen.
 - Wir geben Ihre Schulden, Ihr Einkommen, Ihr Vermögen, Ihre Punktzahl oder andere eingegebene Daten **niemals** an Google oder Werbetreibende weiter.
-- Wir bitten nicht um die Erlaubnis, Sie über Apps und Websites anderer Unternehmen hinweg zu verfolgen, weil wir das nicht tun.
+- Auf dem iPhone fragt die App, bevor eine Anzeige angefordert wird, mit Apples **App-Tracking-Transparenz**-Abfrage um Ihre Erlaubnis. Daten, die Google in der kostenlosen Version für Werbung verarbeitet, etwa eine Gerätekennung, können für Werbung und Messung genutzt werden, was Apple als Tracking behandelt. Wenn Sie **App bitten, nicht zu tracken** wählen, funktioniert die App unverändert und zeigt weiterhin nicht personalisierte Werbung. Sie können das jederzeit unter **Einstellungen → Datenschutz & Sicherheit → Tracking** ändern. Die Werbesoftware kann außerdem Absturzprotokolle und Leistungsdaten (z. B. Startzeit) erfassen.
+- **Optionale Belohnungsanzeigen (kostenlose Version):** Bei einem gesperrten Diagramm können Sie sich entscheiden, eine Anzeige anzusehen. Sie startet nur, wenn Sie die Schaltfläche tippen. Danach ist genau dieses Diagramm etwa 10 Sekunden lang geöffnet und wird dann wieder gesperrt. Es wird nichts von Ihnen verlangt, und es gelten dieselben Daten und Wahlmöglichkeiten wie in diesem Abschnitt beschrieben.
 - Wir zeigen keine Anzeigen bei der Einrichtung, in Formularen, auf dem Bildschirm mit der Punktzahl oder auf der Kaufseite (Paywall) und höchstens eine Anzeige pro Bildschirm.
 - Im Europäischen Wirtschaftsraum, im Vereinigten Königreich, in der Schweiz und in anderen Regionen, in denen das Gesetz es verlangt, zeigt die App die **Einwilligungsabfrage von Google** an, bevor Anzeigen angefordert werden, und die Messung durch Google beginnt erst danach. Anzeigen werden nur entsprechend Ihrer Auswahl ausgeliefert; wenn Sie ablehnen, sehen Sie möglicherweise weniger oder keine Anzeigen. Sie können die Auswahl jederzeit unter **Profil → Datenschutz und Werbung** erneut öffnen.
 - **Vung Plus schaltet jegliche Werbung ab**, und solange Plus aktiv ist, werden keine Anzeigen angefordert.
@@ -142,7 +143,7 @@ Unser Server und unsere Datenbank befinden sich in der EU. Einige der oben genan
 
 **Daten auf unserem Server löschen oder einsehen:** Senden Sie uns per E-Mail Ihre Support-ID (möglichst bevor Sie „Alle Daten löschen“ nutzen) und teilen Sie uns mit, was Sie wünschen. Wir löschen oder übermitteln die damit verknüpften Einladungsdatensätze, Codes und Gewährungen innerhalb eines Monats. Eine Gewährung von kostenlosem Plus endet, wenn wir sie löschen.
 
-**Auf Ihrem Telefon:** App löschen; die Werbe-ID des Geräts zurücksetzen oder Werbe-Tracking in den iOS-Einstellungen einschränken; Ihr Abonnement unter Einstellungen → Ihr Name → Abonnements verwalten oder kündigen.
+**Auf Ihrem Telefon:** App löschen; die Werbe-ID des Geräts zurücksetzen oder Ihre Tracking-Auswahl unter iOS-Einstellungen → Datenschutz & Sicherheit → Tracking ändern; Ihr Abonnement unter Einstellungen → Ihr Name → Abonnements verwalten oder kündigen.
 
 **Gesetzliche Rechte.** Wenn die DSGVO auf Sie anwendbar ist, haben Sie das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung oder Widerspruch gegen die Verarbeitung der personenbezogenen Daten, die wir über Sie gespeichert haben, das Recht auf Datenübertragbarkeit sowie das Recht, Ihre Einwilligung jederzeit zu widerrufen (der Widerruf berührt nicht die Rechtmäßigkeit der bis dahin erfolgten Verarbeitung). Unser Server kennt Sie nur unter Ihrer zufälligen Support-ID, daher benötigen wir diese ID, um Ihre Daten zu finden. Zur Ausübung von Rechten in Bezug auf Daten, die von Google, Apple oder RevenueCat verarbeitet werden, können Sie sich auch direkt an diese wenden.
 

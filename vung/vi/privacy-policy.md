@@ -6,7 +6,7 @@ lang: vi
 
 # Chính sách quyền riêng tư
 
-**Ứng dụng:** Vung ("Ứng dụng") · **Cập nhật lần cuối:** 12 tháng 11 năm 2026 · **Có hiệu lực từ:** 15 tháng 11 năm 2026
+**Ứng dụng:** Vung ("Ứng dụng") · **Cập nhật lần cuối:** 7 tháng 12 năm 2026 · **Có hiệu lực từ:** 7 tháng 12 năm 2026
 
 [English](../../privacy/) (bản tiếng Anh là bản gốc; nếu có khác biệt thì áp dụng bản tiếng Anh, trừ khi luật nước bạn cho bạn quyền lợi cao hơn)
  · [Suomi](../../fi/privacy/) · [Svenska](../../sv/privacy/) · [Deutsch](../../de/privacy/)
@@ -17,7 +17,7 @@ lang: vi
 - **Không cần tài khoản.** Bạn không phải đăng ký hay đăng nhập. Chúng tôi không hỏi tên, email hay số điện thoại.
 - **Một máy chủ nhỏ chỉ dùng cho lời mời và Plus miễn phí.** Nếu bạn dùng **Mời bạn bè**, hoặc được bộ phận hỗ trợ tặng Plus, máy chủ của chúng tôi lưu một mã ngẫu nhiên của Ứng dụng, mã mời của bạn và phần thưởng. Máy chủ không bao giờ nhận dữ liệu tài chính của bạn (xem mục 4.2).
 - **Bản miễn phí có quảng cáo, bản Plus thì không.** Quảng cáo do Google AdMob cung cấp và có một số dữ liệu rời khỏi thiết bị (xem mục 4.4). Chúng tôi không bao giờ đưa cho nhà quảng cáo khoản nợ, thu nhập, tài sản hay điểm số của bạn.
-- **Chúng tôi không bán dữ liệu cá nhân**, và không theo dõi bạn qua ứng dụng, trang web của công ty khác.
+- **Chúng tôi không bán dữ liệu cá nhân**, và trong bản miễn phí, quảng cáo của Google có thể bao gồm "theo dõi" theo định nghĩa của Apple (xem mục 4.4). Chúng tôi xin phép bạn trước, và bạn có thể từ chối.
 - **Bạn có thể xóa mọi thứ** bất cứ lúc nào, trong Ứng dụng và bằng cách gửi email cho chúng tôi (xem mục 9).
 
 ## 2. Ai chịu trách nhiệm
@@ -76,7 +76,8 @@ Bản miễn phí hiển thị quảng cáo có nhãn "Được tài trợ" (Spo
 Những gì chúng tôi làm để hạn chế:
 - Chúng tôi chỉ yêu cầu **quảng cáo không cá nhân hóa**. Quảng cáo được chọn theo bối cảnh chung (quốc gia, ngôn ngữ và màn hình bạn đang xem), không dựa trên hồ sơ về bạn.
 - Chúng tôi **không bao giờ** chuyển khoản nợ, thu nhập, tài sản, điểm số hay dữ liệu bạn đã nhập cho Google hoặc nhà quảng cáo.
-- Chúng tôi không xin phép theo dõi bạn qua ứng dụng và trang web khác, vì chúng tôi không làm vậy.
+- Trên iPhone, trước khi có bất kỳ quảng cáo nào được yêu cầu, Ứng dụng xin phép bạn bằng hộp thoại **App Tracking Transparency** của Apple. Dữ liệu Google xử lý trong bản miễn phí cho quảng cáo, chẳng hạn mã nhận dạng thiết bị, có thể được dùng cho quảng cáo và đo lường, điều mà Apple coi là theo dõi. Nếu bạn chọn **Yêu cầu ứng dụng không theo dõi**, Ứng dụng vẫn hoạt động như cũ và vẫn hiển thị quảng cáo không cá nhân hóa. Bạn có thể đổi lựa chọn bất cứ lúc nào trong iOS **Cài đặt → Quyền riêng tư & Bảo mật → Theo dõi**. Phần mềm quảng cáo cũng có thể thu thập nhật ký sự cố và dữ liệu hiệu năng (như thời gian khởi động).
+- **Quảng cáo có thưởng tùy chọn (bản miễn phí):** Ở biểu đồ đang khóa, bạn có thể chọn xem một quảng cáo. Quảng cáo chỉ bắt đầu khi bạn bấm nút. Sau đó, đúng biểu đồ đó mở trong khoảng 10 giây rồi khóa lại. Bạn không bị yêu cầu gì, và các dữ liệu cùng lựa chọn mô tả trong mục này vẫn áp dụng.
 - Chúng tôi không hiển thị quảng cáo ở phần thiết lập, các biểu mẫu, màn hình điểm số hay màn hình mua Plus, và chỉ tối đa một quảng cáo trên mỗi màn hình.
 - Tại Khu vực Kinh tế châu Âu, Vương quốc Anh, Thụy Sĩ và các khu vực khác mà luật yêu cầu, Ứng dụng hiển thị **thông báo xin đồng ý của Google** trước khi yêu cầu quảng cáo, và việc đo lường của Google chỉ bắt đầu sau bước này. Quảng cáo chỉ được phân phối theo lựa chọn của bạn; nếu từ chối, bạn có thể thấy ít quảng cáo hơn hoặc không có. Bạn có thể mở lại lựa chọn bất cứ lúc nào tại **Hồ sơ → Lựa chọn quyền riêng tư và quảng cáo**.
 - **Vung Plus tắt toàn bộ quảng cáo**, và không có yêu cầu quảng cáo nào được gửi khi Plus còn hiệu lực.
@@ -143,7 +144,7 @@ Máy chủ và cơ sở dữ liệu của chúng tôi đặt tại EU. Một s�
 
 **Xem hoặc xóa dữ liệu trên máy chủ:** gửi email cho chúng tôi kèm mã hỗ trợ (nếu được, hãy làm trước khi bấm "Xóa toàn bộ dữ liệu") và cho biết bạn muốn gì. Chúng tôi xóa hoặc gửi cho bạn hồ sơ lời mời, mã mời và quyền Plus gắn với mã đó trong vòng một tháng. Quyền Plus miễn phí sẽ chấm dứt khi bị xóa.
 
-**Trên điện thoại:** xóa Ứng dụng; đặt lại mã nhận dạng quảng cáo hoặc hạn chế theo dõi quảng cáo trong Cài đặt iOS; quản lý hoặc hủy đăng ký trong Cài đặt → tên của bạn → Đăng ký.
+**Trên điện thoại:** xóa Ứng dụng; đặt lại mã nhận dạng quảng cáo hoặc đổi lựa chọn theo dõi trong Cài đặt iOS → Quyền riêng tư & Bảo mật → Theo dõi; quản lý hoặc hủy đăng ký trong Cài đặt → tên của bạn → Đăng ký.
 
 **Quyền theo pháp luật.** Nếu GDPR áp dụng với bạn, bạn có quyền truy cập, chỉnh sửa, xóa, hạn chế hoặc phản đối việc xử lý dữ liệu cá nhân mà chúng tôi nắm giữ về bạn, quyền di chuyển dữ liệu, và quyền rút lại sự đồng ý bất cứ lúc nào (việc rút lại không ảnh hưởng đến việc xử lý trước đó). Máy chủ chỉ biết bạn qua mã hỗ trợ ngẫu nhiên, nên chúng tôi cần mã đó để tìm dữ liệu của bạn. Với dữ liệu do Google, Apple hoặc RevenueCat xử lý, bạn cũng có thể liên hệ trực tiếp với họ.
 
