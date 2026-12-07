@@ -5,7 +5,7 @@ permalink: /vung/privacy/
 
 # Privacy Policy
 
-**App:** Vung (the "App") · **Last updated:** 12 November 2026 · **Effective from:** 15 November 2026
+**App:** Vung (the "App") · **Last updated:** 7 December 2026 · **Effective from:** 7 December 2026
 
 [Tiếng Việt](../vi/privacy/) · [Suomi](../fi/privacy/) · [Svenska](../sv/privacy/) · [Deutsch](../de/privacy/)
 
@@ -15,7 +15,7 @@ permalink: /vung/privacy/
 - **No account.** You do not need to sign up or log in. We do not ask for your name, email or phone number.
 - **A small server for invites and free Plus, nothing else.** If you use **Invite friends**, or if our support gives you free Plus, our server stores a random ID for the App, your invite code and the rewards. It never receives your financial data (see section 4.2).
 - **The free version shows ads. Plus has none.** Ads are provided by Google AdMob and involve some data leaving your device (see section 4.4). We never give advertisers your debts, income, assets or score.
-- **We never sell your personal data**, and we do not track you across other companies' apps and websites.
+- **We never sell your personal data**, and in the free version Google's ads may involve "tracking" as Apple defines it (see section 4.4). We ask your permission first, and you can say no.
 - **You can delete everything** at any time, in the App and by emailing us (see section 9).
 
 ## 2. Who is responsible
@@ -69,12 +69,13 @@ Our server then stores: both support IDs, the invite code, which ID invited whic
 If you track a mortgage linked to Euribor, the App may request the latest reference rate from a public data service (the European Central Bank's data portal). Like any internet request, this reveals your IP address and device type to that service. The request contains none of your financial data.
 
 ### 4.4 Advertising (free version only)
-The free version shows ads labelled "Sponsored", provided by **Google AdMob** (Google Ireland Limited / Google LLC). While an ad is requested and shown, Google may process your IP address (from which an approximate location is derived), device and operating-system information, an app-specific or device identifier, and information about how you interact with ads. Google may use this for ad delivery, frequency limits, measurement, fraud prevention and security.
+The free version shows ads labelled "Sponsored", provided by **Google AdMob** (Google Ireland Limited / Google LLC). While an ad is requested and shown, Google may process your IP address (from which an approximate location is derived), device and operating-system information, an app-specific or device identifier, and information about how you interact with ads. Google may use this for ad delivery, frequency limits, measurement, fraud prevention and security. The ad software may also collect crash logs and performance data (such as launch time).
 
 What we do to limit this:
 - We request **non-personalised ads only**. Ads are chosen from general context (your country, language and which screen you are on), not from a profile of you.
 - We **never** pass your debts, income, assets, score or other entered data to Google or advertisers.
-- We do not ask for permission to track you across other companies' apps and websites, because we do not do that.
+- On iPhone, before any ad is requested, the App asks your permission through Apple's **App Tracking Transparency** prompt. Ad data that Google processes in the free version, such as a device identifier, may be used for advertising and measurement, which Apple treats as tracking. If you choose **Ask App Not to Track**, the App works the same and still shows non-personalised ads. You can change this at any time in iOS **Settings → Privacy & Security → Tracking**.
+- **Optional rewarded ads (free version):** on a locked chart you can choose to watch an ad. The ad starts only when you tap the button. Afterwards that one chart opens for about 10 seconds and then locks again. Nothing is required of you, and the same data and choices described in this section apply.
 - We do not show ads in setup, forms, the score screen or the paywall, and we show at most one ad per screen.
 - In the European Economic Area, the United Kingdom, Switzerland and other regions where the law requires it, the App shows **Google's consent message** before ads are requested, and Google's measurement starts only after that. Ads are served only according to your choice; if you decline, you may see fewer ads or none. You can reopen the choices at any time in **Profile → Privacy and ads choices**.
 - **Vung Plus turns off all ads**, and no ad requests are made while Plus is active.
@@ -88,7 +89,7 @@ If you email us for support, we receive your email address, what you write, and 
 If you choose to share analytics with app developers in your device settings, Apple may give us anonymous, aggregated crash and usage reports. We cannot identify you from them.
 
 ### 4.7 What we do not do
-We do not use analytics or advertising-profiling software of our own, we do not use fingerprinting, we do not build a profile of you, we do not buy data about you, and we do not sell, rent or trade personal data.
+We do not use analytics or advertising-profiling software of our own (Google's ad software that is part of the free version may collect crash and performance data, as described in section 4.4), we do not use fingerprinting, we do not build a profile of you, we do not buy data about you, and we do not sell, rent or trade personal data.
 
 ## 5. Purposes and legal bases (GDPR)
 
@@ -141,7 +142,7 @@ Our server and database are in the EU. Some providers above (for example Google,
 
 **Delete or see your data on our server:** email us your support ID (before using "Delete all data", if you can) and tell us what you want. We delete or send the invite records, codes and grants linked to it within one month. A free Plus grant ends when we delete it.
 
-**On your phone:** delete the App; reset your device's advertising identifier or limit ad tracking in iOS Settings; manage or cancel your subscription in Settings → your name → Subscriptions.
+**On your phone:** delete the App; reset your device's advertising identifier or change your tracking choice in iOS Settings → Privacy & Security → Tracking; manage or cancel your subscription in Settings → your name → Subscriptions.
 
 **Legal rights.** If the GDPR applies to you, you have the right to access, correct, erase, restrict or object to processing of personal data we hold about you, to data portability, and to withdraw consent at any time (withdrawal does not affect earlier processing). Our server knows you only by your random support ID, so we need that ID to find your data. To exercise rights relating to data processed by Google, Apple or RevenueCat you can also contact them directly.
 
@@ -166,7 +167,7 @@ The App is a personal tracking and education tool. The score, charts, estimates 
 ## 13. Other regions
 
 - **Vietnam:** Where Vietnamese data-protection law (including Decree 13/2023/ND-CP) applies, we process personal data as described here, and the rights and contact route in section 9 apply to you.
-- **United States and elsewhere:** We do not sell or "share" personal information as those terms are defined in US state privacy laws, and we do not use it for targeted advertising based on a profile of you.
+- **United States and elsewhere:** We do not sell or "share" personal information as those terms are defined in US state privacy laws, and we do not use it for targeted advertising based on a profile of you. Ad data processed by Google in the free version is described in section 4.4.
 
 ## 14. Future features
 

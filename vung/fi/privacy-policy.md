@@ -6,7 +6,7 @@ lang: fi
 
 # Tietosuojaseloste
 
-**Sovellus:** Vung ("Sovellus") · **Päivitetty viimeksi:** 12. marraskuuta 2026 · **Voimassa alkaen:** 15. marraskuuta 2026
+**Sovellus:** Vung ("Sovellus") · **Päivitetty viimeksi:** 7. joulukuuta 2026 · **Voimassa alkaen:** 7. joulukuuta 2026
 
 [English](../../privacy/) (englanninkielinen teksti on alkuperäinen; jos käännös poikkeaa siitä, noudatetaan englanninkielistä tekstiä, ellei kotimaasi laki anna sinulle vahvempia oikeuksia) · [Svenska](../../sv/privacy/) · [Deutsch](../../de/privacy/) · [Tiếng Việt](../../vi/privacy/)
 
@@ -16,7 +16,7 @@ lang: fi
 - **Ei käyttäjätiliä.** Sinun ei tarvitse rekisteröityä tai kirjautua sisään. Emme kysy nimeäsi, sähköpostiosoitettasi tai puhelinnumeroasi.
 - **Pieni palvelin kutsuja ja ilmaista Plussaa varten, ei muuta.** Jos käytät **Kutsu ystäviä** -toimintoa tai tukemme antaa sinulle ilmaisen Plussan, palvelimemme tallentaa Sovelluksen satunnaisen tunnuksen, kutsukoodisi ja palkkiot. Se ei koskaan vastaanota taloustietojasi (ks. kohta 4.2).
 - **Ilmaisversiossa on mainoksia. Plus-versiossa ei ole.** Mainokset tuottaa Google AdMob, ja siinä tietoja siirtyy laitteeltasi (ks. kohta 4.4). Emme koskaan anna mainostajille tietoja veloistasi, tuloistasi, varoistasi tai pisteistäsi.
-- **Emme koskaan myy henkilötietojasi**, emmekä seuraa sinua muiden yritysten sovelluksissa ja verkkosivustoilla.
+- **Emme koskaan myy henkilötietojasi**, ja ilmaisversion Google-mainokset voivat Applen määritelmän mukaan olla "seurantaa" (ks. kohta 4.4). Kysymme lupaasi ensin, ja voit kieltäytyä.
 - **Voit poistaa kaiken** milloin tahansa Sovelluksessa ja lähettämällä meille sähköpostia (ks. kohta 9).
 
 ## 2. Kuka vastaa tietojen käsittelystä
@@ -75,7 +75,8 @@ Ilmaisversiossa näytetään mainoksia, joissa on merkintä "Sponsoroitu" ja jot
 Näin rajoitamme tätä:
 - Pyydämme **vain ei-personoituja mainoksia**. Mainokset valitaan yleisen asiayhteyden perusteella (maasi, kielesi ja näkymä, jossa olet), ei sinusta luodun profiilin perusteella.
 - Emme **koskaan** välitä velkojasi, tulojasi, varojasi, pisteitäsi tai muita syöttämiäsi tietoja Googlelle tai mainostajille.
-- Emme pyydä lupaa seurata sinua muiden yritysten sovelluksissa ja verkkosivustoilla, koska emme tee sitä.
+- iPhonessa Sovellus kysyy lupaasi Applen **App Tracking Transparency** -kyselyllä ennen kuin mitään mainosta pyydetään. Tiedot, joita Google käsittelee ilmaisversiossa mainontaa varten, kuten laitetunniste, voivat olla käytössä mainonnassa ja mittauksessa, minkä Apple katsoo seurannaksi. Jos valitset **Pyydä sovellusta olemaan seuraamatta**, Sovellus toimii samalla tavalla ja näyttää edelleen ei-personoituja mainoksia. Voit muuttaa valintaa milloin tahansa iOS:n kohdassa **Asetukset → Tietosuoja ja turvallisuus → Seuranta**. Mainosohjelmisto voi lisäksi kerätä kaatumislokeja ja suorituskykytietoja (esim. käynnistysaika).
+- **Vapaaehtoiset palkkiomainokset (ilmaisversio):** Lukitussa kaaviossa voit halutessasi katsoa mainoksen. Mainos alkaa vain, kun painat painiketta. Sen jälkeen juuri tämä kaavio avautuu noin 10 sekunniksi ja lukittuu sitten uudelleen. Sinulta ei vaadita mitään, ja tässä kohdassa kuvatut tiedot ja valinnat pätevät samalla tavalla.
 - Emme näytä mainoksia käyttöönotossa, lomakkeissa, pisteet-näkymässä tai maksunäkymässä, ja näytämme enintään yhden mainoksen näkymää kohti.
 - Euroopan talousalueella, Yhdistyneessä kuningaskunnassa, Sveitsissä ja muilla alueilla, joilla laki sitä edellyttää, Sovellus näyttää **Googlen suostumusviestin** ennen mainosten hakemista, ja Googlen mittaus alkaa vasta sen jälkeen. Mainoksia näytetään vain valintasi mukaisesti; jos kieltäydyt, näet vähemmän mainoksia tai et lainkaan. Voit avata valinnat uudelleen milloin tahansa kohdasta **Profiili → Yksityisyys ja mainokset**.
 - **Vung Plus poistaa kaikki mainokset**, eikä mainospyyntöjä tehdä, kun Plus on voimassa.
@@ -142,7 +143,7 @@ Palvelimemme ja tietokantamme sijaitsevat EU:ssa. Jotkin edellä mainituista pal
 
 **Palvelimellamme olevien tietojen poistaminen tai tarkastaminen:** lähetä meille tukitunnuksesi sähköpostitse (mieluiten ennen kuin käytät "Poista kaikki tiedot" -toimintoa) ja kerro, mitä haluat. Poistamme tai toimitamme siihen liitetyt kutsutiedot, koodit ja myönnöt kuukauden kuluessa. Ilmaisen Plussan myöntö päättyy, kun poistamme sen.
 
-**Puhelimessasi:** poista Sovellus; nollaa laitteen mainostunniste tai rajoita mainosseurantaa iOS:n asetuksissa; hallitse tai peruuta tilauksesi kohdassa Asetukset → nimesi → Tilaukset.
+**Puhelimessasi:** poista Sovellus; nollaa laitteen mainostunniste tai muuta seurantavalintaasi iOS:n kohdassa Asetukset → Tietosuoja ja turvallisuus → Seuranta; hallitse tai peruuta tilauksesi kohdassa Asetukset → nimesi → Tilaukset.
 
 **Lakisääteiset oikeudet.** Jos GDPR on sovellettavissa sinuun, sinulla on oikeus saada pääsy sinua koskeviin henkilötietoihin, oikaista, poistaa tai rajoittaa niiden käsittelyä tai vastustaa sitä, oikeus siirtää tiedot järjestelmästä toiseen sekä oikeus peruuttaa suostumuksesi milloin tahansa (peruuttaminen ei vaikuta aiemman käsittelyn lainmukaisuuteen). Palvelimemme tuntee sinut vain satunnaisella tukitunnuksellasi, joten tarvitsemme tunnuksen löytääksemme tietosi. Voit myös ottaa yhteyttä suoraan Googleen, Appleen tai RevenueCatiin, jos haluat käyttää oikeuksiasi niiden käsittelemiin tietoihin liittyen.
 
