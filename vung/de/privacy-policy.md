@@ -64,7 +64,7 @@ Unser Server speichert dann: beide Support-IDs, den Einladungscode, welche ID we
 
 **Serverprotokolle.** Wie bei jedem Internetdienst sehen unser Server und sein Hosting-Anbieter Ihre IP-Adresse und den Zeitpunkt jeder Anfrage. Wir nutzen dies nur für die Sicherheit und zur Verhinderung von Missbrauch und bewahren es bis zu 30 Tage auf.
 
-**Hosting.** Der Server und seine Datenbank laufen bei Heroku (Salesforce, Inc.) in dessen EU-Region (Rechenzentren von Amazon Web Services in Irland). Der Anbieter handelt als unser Auftragsverarbeiter.
+**Hosting.** Der Server und seine Datenbank laufen auf Amazon Lightsail, einem Dienst von Amazon Web Services (Amazon Web Services EMEA SARL), in der AWS-Region Europa (Stockholm) in Schweden. Der Anbieter handelt als unser Auftragsverarbeiter.
 
 ### 4.3 Zinsdaten
 Wenn Sie eine an den Euribor gekoppelte Hypothek erfassen, kann die App den aktuellen Referenzzins bei einem öffentlichen Datendienst (Datenportal der Europäischen Zentralbank) abrufen. Wie bei jeder Internetanfrage werden dadurch Ihre IP-Adresse und Ihr Gerätetyp diesem Dienst bekannt. Die Anfrage enthält keine Ihrer Finanzdaten.
@@ -110,7 +110,7 @@ Wir setzen keine eigene Analyse- oder Werbeprofiling-Software ein, wir nutzen ke
 
 - **Apple** (und **Google** unter Android) für Käufe und die Verteilung der App sowie Apple für App Attest.
 - **RevenueCat, Inc.** für die Abonnementverwaltung und kostenlose Plus-Zeit.
-- **Heroku (Salesforce, Inc.)** für den Betrieb unseres Servers und unserer Datenbank in der EU.
+- **Amazon Web Services** (AWS Lightsail) für den Betrieb unseres Servers und unserer Datenbank in Schweden, in der EU.
 - **Google AdMob** für Werbung in der kostenlosen Version.
 - **Die Europäische Zentralbank** (öffentlicher Datendienst) für Zinsabfragen.
 - Behörden, soweit das Gesetz es verlangt.
@@ -119,7 +119,7 @@ Wir verkaufen keine personenbezogenen Daten. Wir haben keine weiteren Werbe- ode
 
 ## 7. Übermittlungen außerhalb des EWR
 
-Unser Server und unsere Datenbank befinden sich in der EU. Einige der oben genannten Anbieter (zum Beispiel Google, Apple, RevenueCat und Salesforce, das Unternehmen hinter Heroku) haben ihren Sitz in den USA oder anderen Ländern oder verarbeiten dort Daten. In diesem Fall stützen wir uns auf die von der DSGVO geforderten Garantien, etwa den EU-US Data Privacy Framework (sofern der Anbieter zertifiziert ist) oder die EU-Standardvertragsklauseln.
+Unser Server und unsere Datenbank befinden sich in der EU. Einige der oben genannten Anbieter (zum Beispiel Google, Apple, RevenueCat und Amazon Web Services, dessen Muttergesellschaft in den USA ansässig ist) haben ihren Sitz in den USA oder anderen Ländern oder verarbeiten dort Daten. In diesem Fall stützen wir uns auf die von der DSGVO geforderten Garantien, etwa den EU-US Data Privacy Framework (sofern der Anbieter zertifiziert ist) oder die EU-Standardvertragsklauseln.
 
 ## 8. Speicherdauer
 

@@ -63,7 +63,7 @@ Our server then stores: both support IDs, the invite code, which ID invited whic
 
 **Server logs.** Like any internet service, our server and its hosting provider see your IP address and the time of each request. We use this only for security and to prevent abuse, and keep it for up to 30 days.
 
-**Hosting.** The server and its database run with Heroku (Salesforce, Inc.), in its EU region (data centres of Amazon Web Services in Ireland). The provider acts as our processor.
+**Hosting.** The server and its database run on Amazon Lightsail, a service of Amazon Web Services (Amazon Web Services EMEA SARL), in the AWS Europe (Stockholm) region in Sweden. The provider acts as our processor.
 
 ### 4.3 Interest-rate data
 If you track a mortgage linked to Euribor, the App may request the latest reference rate from a public data service (the European Central Bank's data portal). Like any internet request, this reveals your IP address and device type to that service. The request contains none of your financial data.
@@ -109,7 +109,7 @@ We do not use analytics or advertising-profiling software of our own (Google's a
 
 - **Apple** (and **Google** on Android) for purchases and app distribution, and Apple for App Attest.
 - **RevenueCat, Inc.** for subscription management and free Plus time.
-- **Heroku (Salesforce, Inc.)** for running our server and database in the EU.
+- **Amazon Web Services** (AWS Lightsail) for running our server and database in Sweden, in the EU.
 - **Google AdMob** for ads in the free version.
 - **The European Central Bank** (public data service) for interest-rate lookups.
 - Authorities, where the law requires it.
@@ -118,7 +118,7 @@ We do not sell personal data. We have no other advertising or data partners.
 
 ## 7. Transfers outside the EEA
 
-Our server and database are in the EU. Some providers above (for example Google, Apple, RevenueCat and Salesforce, the company behind Heroku) are based in or process data in the United States or other countries. Where this happens we rely on safeguards required by the GDPR, such as the EU–US Data Privacy Framework (if the provider is certified) or the EU Standard Contractual Clauses.
+Our server and database are in the EU. Some providers above (for example Google, Apple, RevenueCat and Amazon Web Services, whose parent company is based in the United States) are based in or process data in the United States or other countries. Where this happens we rely on safeguards required by the GDPR, such as the EU–US Data Privacy Framework (if the provider is certified) or the EU Standard Contractual Clauses.
 
 ## 8. How long we keep data
 

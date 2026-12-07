@@ -36,7 +36,7 @@ export default {
 <p>If you use invite codes, our server stores: a random user ID created on your device, your invite code, the end date of any bonus Plus time, and the public key and a counter of an Apple App Attest key. App Attest lets us check that requests come from a genuine copy of the app, and Apple takes part in this check. We do not store your name, email, IP address or expenses. When you use <em>Delete all data</em> in the app, your server record is deleted. A referral record may remain without any ID so that yearly limits keep working.</p>
 
 <h2>8. Hosting and logs</h2>
-<p>The server runs on Heroku in {{serverRegion}}. Heroku’s routing logs can contain IP addresses for a short time; our own logs contain only the request path, status code and duration. We use your IP address in memory only, to limit abuse.</p>
+<p>The server runs on Amazon Web Services (AWS Lightsail) in {{serverRegion}}. Our hosting provider can see IP addresses of requests for a short time; our own logs contain only the request path, status code and duration. We use your IP address in memory only, to limit abuse.</p>
 
 <h2>9. How long we keep data</h2>
 <p>Data on your device stays until you delete it or remove the app. Server records stay until you use Delete all data or ask us to delete them. Third parties (Google, RevenueCat, Apple) keep data under their own policies.</p>

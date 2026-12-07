@@ -12,14 +12,14 @@ code{background:rgba(127,127,127,.15);padding:1px 5px;border-radius:4px;font-siz
 <body><header><a class="brand" href="../../">vTasku</a>
 <nav><a href="../../privacy/fi/">Tietosuojakäytäntö</a><a href="../../terms/fi/">Käyttöehdot</a><a href="../../support/fi/">Tuki</a></nav>
 <span class="lang"><a href="../../privacy/" hreflang="en" lang="en">English</a> · <a href="../../privacy/vi/" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="../../privacy/de/" hreflang="de" lang="de">Deutsch</a> · <a href="../../privacy/sv/" hreflang="sv" lang="sv">Svenska</a></span></header>
-<main><h1>Tietosuojakäytäntö</h1><p class="meta">Voimassa alkaen: 2026-11-15</p>
+<main><h1>Tietosuojakäytäntö</h1><p class="meta">Voimassa alkaen: 2026-12-07</p>
 <p>Tämä käytäntö kertoo, mitä vTasku (”sovellus”) tekee tiedoille. Lyhyesti: <strong>menosi, muistiinpanosi, kuittikuvasi ja budjettisi pysyvät laitteellasi. Meillä ei ole käyttäjätilejä emmekä voi lukea niitä.</strong></p>
 
 <h2>1. Rekisterinpitäjä</h2>
 <p>vTaskua ylläpitää Thinh Dinh, Finland. Yhteystiedot tietosuojakysymyksiin: <a href="mailto:tikki.dinh@gmail.com">tikki.dinh@gmail.com</a>.</p>
 
 <h2>2. Mikä pysyy laitteellasi</h2>
-<p>Kaikki menot, luokat, muistiinpanot, kuittikuvat, budjetit, toistuvat menot, haut ja asetukset tallennetaan vain laitteellesi. vTasku ei yhdisty pankkiisi tai lompakkoosi. Apple Pay -tallennus saa vain summan ja kauppiaan nimen, jotka <em>itse</em> määrität Apple-oikotiessä, ja säilyttää ne laitteellasi.</p>
+<p>Kaikki menot, luokat, muistiinpanot, kuittikuvat, budjetit, toistuvat menot, haut, suosikkipaikat ja asetukset tallennetaan vain laitteellesi. vTasku ei yhdisty pankkiisi tai lompakkoosi. Apple Pay -tallennus saa vain summan ja kauppiaan nimen, jotka <em>itse</em> määrität Apple-oikotiessä, ja säilyttää ne laitteellasi.</p>
 
 <h2>3. Mikä poistuu laitteeltasi</h2>
 <table>
@@ -27,7 +27,8 @@ code{background:rgba(127,127,127,.15);padding:1px 5px;border-radius:4px;font-siz
 <tr><td>Mainokset (Free-paketti)</td><td>Laitetunnisteet, IP-osoite (likimääräinen sijainti), mainosten käyttö, diagnostiikka</td><td>Google AdMob</td></tr>
 <tr><td>Plus-osto</td><td>Anonyymi käyttäjätunnus ja ostohistoriasi</td><td>RevenueCat sekä Apple App Store / Google Play</td></tr>
 <tr><td>Kutsukoodit (kun saatavilla)</td><td>Laitteellasi luotu satunnainen tunnus, kutsukoodisi, antamasi koodi ja Apple App Attest -avain (ks. kohta 7)</td><td>Palvelimemme</td></tr>
-<tr><td>iCloud-varmuuskopio (Plus, valinnainen)</td><td>Kopio menoistasi, budjeteistasi, nimikkeistäsi ja toistuvista menoistasi</td><td>Oma iCloud-tilisi, Applen säilyttämä</td></tr>
+<tr><td>iCloud-varmuuskopio (Plus, valinnainen)</td><td>Kopio menoistasi, budjeteistasi, nimikkeistäsi, toistuvista menoistasi ja tallennetuista paikoistasi</td><td>Oma iCloud-tilisi, Applen säilyttämä</td></tr>
+<tr><td>Paikkahaku (Plus)</td><td>Teksti, jonka kirjoitat löytääksesi paikan</td><td>Apple Maps (Apple)</td></tr>
 </table>
 <p>iCloud-varmuuskopio on pois päältä, kunnes otat sen käyttöön Asetuksissa. Apple säilyttää kopion iCloud-tililläsi, ja vain vTasku laitteillasi voi lukea sen; meillä ei ole pääsyä siihen. Poista kaikki tiedot poistaa myös iCloud-kopion.</p>
 <p>Mikään muu ei poistu laitteeltasi. Emme käytä tietojasi analytiikka- tai tekoälypalveluissa. Emme käytä sovelluksen tietoja seuraamaan sinua muissa sovelluksissa ja verkkosivustoilla.</p>
@@ -45,7 +46,7 @@ code{background:rgba(127,127,127,.15);padding:1px 5px;border-radius:4px;font-siz
 <p>Jos käytät kutsukoodeja, palvelimemme tallentaa: laitteellasi luodun satunnaisen käyttäjätunnuksen, kutsukoodisi, mahdollisen Plus-bonusajan päättymispäivän sekä Apple App Attest -avaimen julkisen avaimen ja laskurin. App Attestilla tarkistamme, että pyynnöt tulevat aidosta sovelluksen kopiosta, ja Apple osallistuu tähän tarkistukseen. Emme tallenna nimeäsi, sähköpostiosoitettasi, IP-osoitettasi tai menojasi. Kun käytät sovelluksessa toimintoa <em>Poista kaikki tiedot</em>, palvelinrekisterisi poistetaan. Kutsutietue voi jäädä ilman mitään tunnusta, jotta vuosirajat toimivat edelleen.</p>
 
 <h2>8. Palvelinympäristö ja lokit</h2>
-<p>Palvelin toimii Herokussa alueella the European Union (Ireland). Herokun reitityslokit voivat sisältää IP-osoitteita lyhyen aikaa; omat lokimme sisältävät vain pyynnön polun, tilakoodin ja keston. Käytämme IP-osoitettasi vain muistissa väärinkäytön rajoittamiseen.</p>
+<p>Palvelin toimii Amazon Web Servicesissä (AWS Lightsail) alueella the European Union (Sweden). Palvelinhotellin tarjoaja voi nähdä pyyntöjen IP-osoitteet lyhyen aikaa; omat lokimme sisältävät vain pyynnön polun, tilakoodin ja keston. Käytämme IP-osoitettasi vain muistissa väärinkäytön rajoittamiseen.</p>
 
 <h2>9. Kuinka kauan säilytämme tietoja</h2>
 <p>Laitteellasi olevat tiedot säilyvät, kunnes poistat ne tai poistat sovelluksen. Palvelintietueet säilyvät, kunnes käytät toimintoa Poista kaikki tiedot tai pyydät meitä poistamaan ne. Kolmannet osapuolet (Google, RevenueCat, Apple) säilyttävät tietoja omien käytäntöjensä mukaan.</p>
@@ -63,6 +64,6 @@ code{background:rgba(127,127,127,.15);padding:1px 5px;border-radius:4px;font-siz
 <p>Myöhempi versio voi tarjota valinnaisen, oletuksena pois päältä olevan kytkimen hintojen anonyymiin jakamiseen (julkinen paikan nimi, luokka, summa ja päivämäärä, ilman kellonaikaa, sijaintia, muistiinpanoja, kuvia, IP-osoitetta tai käyttäjätunnusta). Se näyttää tarkasti, mitä lähetetään, sen voi sammuttaa milloin tahansa, ja päivitämme tämän käytännön ja pyydämme suostumuksesi sovelluksessa ennen kuin se alkaa.</p>
 
 <h2>14. Muutokset</h2>
-<p>Tärkeistä muutoksista ilmoitamme sovelluksessa ennen niiden voimaantuloa. Voimassa alkaen: 2026-11-15.</p>
+<p>Tärkeistä muutoksista ilmoitamme sovelluksessa ennen niiden voimaantuloa. Voimassa alkaen: 2026-12-07.</p>
 </main>
 <footer>© vTasku · Thinh Dinh · <a href="mailto:tikki.dinh@gmail.com">tikki.dinh@gmail.com</a></footer></body></html>
